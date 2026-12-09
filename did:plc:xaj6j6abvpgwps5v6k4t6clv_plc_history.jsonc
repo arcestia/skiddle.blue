@@ -62,3 +62,26 @@
     "atproto": "did:key:zQ3shr6XWVn8XGh3Dg1w2uU39JxkNVB4W4gNA5p3MYjpZLktT"
   }
 }
+{
+  "alsoKnownAs": [
+    "at://skiddle.blue"
+  ],
+  "prev": "bafyreihc3agyhabi2l5z4qglscj2vbcxvrxtjs6ipav4p4x4v6gd6k32qu",
+  "rotationKeys": [
+    "did:key:zQ3shZ96TciczMymmfwitmid7jUjZD22HoLcmLnaZgeyogVex",
+    "did:key:zQ3shhCGUqDKjStzuDxPkTxN6ujddP4RkEKJJouJGRRkaLGbg",
+    "did:key:zQ3shpKnbdPx3g3CmPf5cRVTPe1HtSwVn5ish3wSnDPQCbLJK"
+  ],
+  "services": {
+    "atproto_pds": {
+      "endpoint": "https://rhizopogon.us-west.host.bsky.network",
+      "type": "AtprotoPersonalDataServer"
+    }
+  },
+  "sig": "BPjvlML_fEChMDMYXsXBq-_BqNznzlMw4D69iGqp-t92A-gaOxNaeTvGw4S8iRyirJ3A9sViKdwWzItKa7VQHg",
+  "type": "plc_operation",
+  "verificationMethods": {
+    "atproto": "did:key:zQ3shr6XWVn8XGh3Dg1w2uU39JxkNVB4W4gNA5p3MYjpZLktT",
+    "atproto_kem": "did:key:zDnaer6hXCaxFNKARunq7m52Nw6S5DpAcQ7VjT7CUgf7bAn5g"
+  }
+}
